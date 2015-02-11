@@ -1,5 +1,6 @@
 JAMon is on Maven. The Maven pom dependency follows (substitute the appropriate version):
-    <dependencies>
+   
+   <dependencies>
         <dependency>
             <groupId>com.jamonapi</groupId>
             <artifactId>jamon</artifactId>
